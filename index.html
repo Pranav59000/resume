@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav Gupta - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            background-color: #f5f0eb;
+            color: #2d2d2d;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        nav {
+            background-color: #2d2d2d;
+            padding: 0 30px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 55px;
+        }
+
+        #nav-logo {
+            font-family: 'Playfair Display', serif;
+            color: #e8c17a;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #ccc;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #e8c17a;
+        }
+
+        #hero {
+            background-color: #2d2d2d;
+            color: white;
+            text-align: center;
+            padding: 60px 20px 50px;
+        }
+
+        .profile-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #e8c17a;
+            color: #2d2d2d;
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        #hero h1 {
+            font-size: 38px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        #hero .tagline {
+            font-size: 17px;
+            color: #bbb;
+            font-weight: 300;
+        }
+
+        .location-badge {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 5px 16px;
+            border: 1px solid #555;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #aaa;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 30px 35px;
+            margin-bottom: 25px;
+            border: 1px solid #e0dbd3;
+        }
+
+        section h2 {
+            font-size: 22px;
+            color: #2d2d2d;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e8c17a;
+            display: inline-block;
+        }
+
+        .about-text {
+            font-size: 16px;
+            color: #555;
+            font-weight: 300;
+            max-width: 650px;
+            line-height: 1.8;
+        }
+
+        .experience-card {
+            background-color: #faf8f5;
+            border-left: 3px solid #e8c17a;
+            padding: 20px 25px;
+            border-radius: 0 6px 6px 0;
+            margin-top: 10px;
+        }
+
+        .experience-card h3 {
+            font-size: 19px;
+            color: #2d2d2d;
+            margin-bottom: 2px;
+        }
+
+        .card-date {
+            font-size: 13px;
+            color: #999;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .card-subtitle {
+            font-size: 14px;
+            color: #777;
+            font-style: italic;
+            margin: 5px 0 12px;
+        }
+
+        .card-list {
+            padding-left: 18px;
+        }
+
+        .card-list li {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 6px;
+            font-weight: 300;
+        }
+
+        .education-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .education-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #faf8f5;
+            padding: 18px 25px;
+            border-radius: 6px;
+            border: 1px solid #ece7df;
+        }
+
+        .education-card .edu-info h3 {
+            font-size: 17px;
+            margin-bottom: 2px;
+        }
+
+        .education-card .edu-info p {
+            font-size: 14px;
+            color: #888;
+        }
+
+        .education-card .edu-date {
+            font-size: 13px;
+            color: #aaa;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .project-card {
+            background-color: #faf8f5;
+            border-left: 3px solid #e8c17a;
+            padding: 20px 25px;
+            border-radius: 0 6px 6px 0;
+            margin-top: 10px;
+        }
+
+        .project-card h3 {
+            font-size: 19px;
+            margin-bottom: 2px;
+        }
+
+        .achievement-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .achievement-list li {
+            font-size: 15px;
+            color: #555;
+            font-weight: 300;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0ece5;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .achievement-list li:last-child {
+            border-bottom: none;
+        }
+
+        .achievement-list li::before {
+            content: "\2605";
+            position: absolute;
+            left: 0;
+            color: #e8c17a;
+        }
+
+        #skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        #skills-table th {
+            background-color: #2d2d2d;
+            color: white;
+            padding: 12px 16px;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        #skills-table td {
+            padding: 12px 16px;
+            font-size: 15px;
+            border-bottom: 1px solid #ece7df;
+            color: #555;
+        }
+
+        #skills-table tr:nth-child(even) {
+            background-color: #faf8f5;
+        }
+
+        #skills-table tr:hover {
+            background-color: #f0ece5;
+        }
+
+        .interests-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .interest-tag {
+            background-color: #2d2d2d;
+            color: #e8c17a;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .strengths-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .strength-box {
+            flex: 1;
+            background-color: #faf8f5;
+            border: 1px solid #ece7df;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            font-size: 15px;
+            color: #555;
+            font-weight: 400;
+            transition: transform 0.2s;
+        }
+
+        .strength-box:hover {
+            transform: translateY(-3px);
+        }
+
+        .strength-icon {
+            font-size: 28px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        footer {
+            background-color: #2d2d2d;
+            color: #aaa;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer .footer-name {
+            font-family: 'Playfair Display', serif;
+            color: #e8c17a;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        footer p {
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                height: auto;
+                padding: 12px 20px;
+                gap: 8px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            #hero h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 25px 20px;
+            }
+
+            .education-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+
+            .strengths-container {
+                flex-direction: column;
+            }
+
+            .interests-container {
+                gap: 8px;
+            }
+
+            .interest-tag {
+                font-size: 12px;
+                padding: 6px 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div id="nav-logo">PG</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+        </ul>
+    </nav>
+
+    <header id="hero">
+        <div class="profile-circle">P</div>
+        <h1>Pranav Gupta</h1>
+        <p class="tagline">Commerce Student | Young Entrepreneur</p>
+        <span class="location-badge">Faridabad, Haryana</span>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p class="about-text">I am a commerce student currently pursuing B.Com (Hons.) from Delhi University and BBA (Digital Business &amp; Entrepreneurship) from IIM Bangalore. I have a strong interest in business, startups, and how ideas turn into real products. I am looking for opportunities where I can learn, contribute, and gain practical exposure in the field of business and management.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience-card">
+                <h3>Founder - Neon Customs</h3>
+                <span class="card-date">2023 - Present</span>
+                <p class="card-subtitle">Customised products and gifting business</p>
+                <ul class="card-list">
+                    <li>Started a small business focused on customised products like neon lights, headphones, and gifting items</li>
+                    <li>Worked on everything from product selection to dealing with customers</li>
+                    <li>Learned how to price products, understand customer preferences, and manage basic sales</li>
+                    <li>Gained hands-on experience in running and managing a business at an early stage</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="edu-info">
+                        <h3>B.Com (Hons.)</h3>
+                        <p>Delhi University</p>
+                    </div>
+                    <span class="edu-date">2025 - Present</span>
+                </div>
+                <div class="education-card">
+                    <div class="edu-info">
+                        <h3>BBA (Digital Business &amp; Entrepreneurship)</h3>
+                        <p>IIM Bangalore</p>
+                    </div>
+                    <span class="edu-date">2025 - Present</span>
+                </div>
+                <div class="education-card">
+                    <div class="edu-info">
+                        <h3>Class XII - Commerce</h3>
+                        <p>Modern Vidya Niketan, Sector 17, Faridabad</p>
+                    </div>
+                    <span class="edu-date">2025</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Hydrip</h3>
+                <span class="card-date">Startup Concept</span>
+                <p class="card-subtitle">Tumblers &amp; Portable Blenders</p>
+                <ul class="card-list">
+                    <li>Built a startup concept around tumblers and portable blenders</li>
+                    <li>Focused on creating products that are easy to carry and useful for everyday use</li>
+                    <li>Thought through branding, target audience, and how the product would stand out</li>
+                    <li>Explored ideas around design, functionality, and market demand</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <ul class="achievement-list">
+                <li>Received a scholarship in Class XII for academic performance</li>
+                <li>Cleared entrance exams like IPM (Rohtak), NPAT, and SNAP</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <table id="skills-table">
+                <thead>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Communication and Presentation</td>
+                        <td>Soft Skill</td>
+                    </tr>
+                    <tr>
+                        <td>Basic Understanding of Business and Finance</td>
+                        <td>Domain Knowledge</td>
+                    </tr>
+                    <tr>
+                        <td>MS Excel</td>
+                        <td>Technical</td>
+                    </tr>
+                    <tr>
+                        <td>MS Office</td>
+                        <td>Technical</td>
+                    </tr>
+                    <tr>
+                        <td>Problem-Solving and Decision-Making</td>
+                        <td>Soft Skill</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests</h2>
+            <div class="interests-container">
+                <span class="interest-tag">Startups &amp; Entrepreneurship</span>
+                <span class="interest-tag">Business Ideas &amp; Strategy</span>
+                <span class="interest-tag">Technology &amp; New Trends</span>
+                <span class="interest-tag">Product Design</span>
+            </div>
+        </section>
+
+        <section id="strengths">
+            <h2>Strengths</h2>
+            <div class="strengths-container">
+                <div class="strength-box">
+                    <span class="strength-icon">&#128269;</span>
+                    Curious and willing to learn
+                </div>
+                <div class="strength-box">
+                    <span class="strength-icon">&#128640;</span>
+                    Takes initiative and tries new ideas
+                </div>
+                <div class="strength-box">
+                    <span class="strength-icon">&#9889;</span>
+                    Able to adapt quickly
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p class="footer-name">Pranav Gupta</p>
+        <p>Faridabad, Haryana</p>
+        <p>B.Com (Hons.), Delhi University | BBA (DBE), IIM Bangalore</p>
+    </footer>
+
+</body>
+</html>
